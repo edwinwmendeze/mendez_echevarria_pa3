@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788632005115",
+    "project_id": "mendez-pa3",
+    "storage_bucket": "mendez-pa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788632005115:android:48447215a0c7058780435e",
+        "android_client_info": {
+          "package_name": "mendez.echevarria.pa3.org"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARyfpbJnWMPJ1lFiYa29BgD-ZftefqEmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
